@@ -1,0 +1,10 @@
+# 原曲和歌词有版权，不进仓库
+input/*
+!input/README.md
+
+# 生成的文件
+build/
+out/
+__pycache__/
+*.pyc
+*.so
